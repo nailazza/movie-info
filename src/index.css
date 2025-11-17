@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Background global */
+body {
+  @apply bg-gray-100 text-gray-900;
+  font-family: system-ui, sans-serif;
+}
+
+/* Hilangkan margin default di root */
+#root {
+  @apply min-h-screen flex flex-col;
+}
+
+/* Style untuk link umum */
+a {
+  @apply text-blue-600 hover:underline;
+}
+
+/* Card default (bisa dipakai di banyak tempat) */
+.card {
+  @apply bg-white p-4 rounded-lg shadow-md;
+}
+
+/* Animasi halus */
+.transition-base {
+  @apply transition-all duration-200 ease-in-out;
+}
+
+/* Navbar hover */
+.nav-item {
+  @apply hover:text-yellow-400 transition-base;
+}
